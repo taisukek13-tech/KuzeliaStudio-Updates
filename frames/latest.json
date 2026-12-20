@@ -1,8 +1,8 @@
 {
   "app": "KuzeliaFrames",
-  "version": "0.2.1",
-  "notes": "アプリ内の更新確認とダウンロード、ZIP からの更新、作品を保存して再起動、以前の版への復元を追加しました。",
-  "file": "KuzeliaFrames_v0.2.1_Windows.zip",
-  "size": 7849216,
-  "sha256": "ce9f37eda28b5714bfb5a1f4194a32a52bb53d28da13e5ebf9bf5b5db8876ee8"
+  "version": "0.3.0",
+  "notes": "原画と録音から作る口パク、雨の演出、映像チェックとGPU設定、9カット・30秒の編集できる見本を追加しました。",
+  "file": "KuzeliaFrames_v0.3.0_Windows.zip",
+  "size": 15622250,
+  "sha256": "779f4cffde2903e861b34bb0fa668e1cbe5848c5ec4e2448b1e375ba13b513c1"
 }
