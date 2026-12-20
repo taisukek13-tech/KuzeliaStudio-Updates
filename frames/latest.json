@@ -1,0 +1,8 @@
+{
+  "app": "KuzeliaFrames",
+  "version": "0.2.1",
+  "notes": "アプリ内の更新確認とダウンロード、ZIP からの更新、作品を保存して再起動、以前の版への復元を追加しました。",
+  "file": "KuzeliaFrames_v0.2.1_Windows.zip",
+  "size": 7849216,
+  "sha256": "ce9f37eda28b5714bfb5a1f4194a32a52bb53d28da13e5ebf9bf5b5db8876ee8"
+}
